@@ -5,5 +5,3 @@ __pycache__/
 *.db
 .vscode/
 .idea/
-.env.example  
- 
