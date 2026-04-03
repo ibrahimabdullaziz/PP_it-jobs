@@ -6,6 +6,8 @@ A lightweight Python automation tool that monitors LinkedIn for the latest **IT 
 
 No API keys. No Selenium. No heavy browser automation. This bot uses LinkedIn's lightweight Guest API to fetch job postings, filters them for IT-ops relevance, deduplicates via SQLite, and forwards Markdown-formatted messages to Telegram 24/7.
 
+**Join the live channel directly**: [t.me/it_jobs_linkedin](https://t.me/it_jobs_linkedin)
+
 ### Target Roles
 
 - System Administrator / SysAdmin
