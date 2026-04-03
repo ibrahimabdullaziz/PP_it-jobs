@@ -22,7 +22,7 @@ class TelegramNotifier:
             return
         
         try:
-            msg = "🤖 *LinkedIn Job Scraper Bot Started*\n\nRunning and checking for new jobs every few minutes\\."
+            msg = "🖥️ *IT Infrastructure Job Scraper Started*\n\nMonitoring LinkedIn for SysAdmin, NetEng, DevOps \& Cloud roles\\."
             await self.bot.send_message(
                 chat_id=TELEGRAM_CHAT_ID,
                 text=msg,
@@ -40,7 +40,7 @@ class TelegramNotifier:
 
         # Optional: Summary message if there are many jobs
         if len(jobs) > 5:
-            await self._send_text(f"🚀 Found *{len(jobs)} new jobs*\\! Sending them now\\.\\.\\.")
+            await self._send_text(f"🚀 Found *{len(jobs)} new IT Infra jobs*\\! Sending them now\\.\\.\\.")
 
         for job in jobs:
             msg_text = job.to_telegram_markdown()
