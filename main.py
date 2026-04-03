@@ -14,7 +14,7 @@ logger.add(sys.stdout, level=LOG_LEVEL, format="<green>{time:YYYY-MM-DD HH:mm:ss
 
 async def scrape_and_notify(repo: JobRepository, notifier: TelegramNotifier):
     """Main pipeline execution for a single scrape cycle."""
-    logger.info("Starting scheduled scrape cycle for multiple keywords and locations...")
+    logger.info("Starting IT Infrastructure scrape cycle across keywords and locations...")
     
     # 1. Scrape all combinations
     scraped_jobs = []
