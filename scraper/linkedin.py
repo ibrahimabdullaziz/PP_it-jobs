@@ -8,6 +8,7 @@ import random
 
 from models.job import Job
 from filters.date_filter import is_from_today
+from filters.relevance_filter import is_relevant_it_ops_job
 
 # Standard browser headers to avoid basic blocks
 USER_AGENTS = [
@@ -87,6 +88,10 @@ def parse_jobs(html: str) -> List[Job]:
             # Apply date filter strictly on the client side just in case 'f_TPR' failed
             # If date format is totally unrecognized, the filter allows it to prevent misses.
             if posted_date and not is_from_today(posted_date):
+                continue
+
+            # Apply IT Infrastructure & Operations relevance filter
+            if not is_relevant_it_ops_job(title):
                 continue
 
             # URL
