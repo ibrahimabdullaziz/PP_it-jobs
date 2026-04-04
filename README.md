@@ -40,7 +40,7 @@ The bot is controlled entirely by **Environment Variables**.
 | `TELEGRAM_BOT_TOKEN`      | Token from `@BotFather`                    | `123456:ABC-DEF...`                                                                                 |
 | `TELEGRAM_CHAT_ID`        | Your channel/group ID (prefix with `-100`) | `-100123456789`                                                                                     |
 | `LINKEDIN_KEYWORDS`       | Comma-separated search terms               | `system administrator, devops, network engineer, cloud architect, infrastructure, linux, sars, sre` |
-| `LINKEDIN_LOCATIONS`      | Comma-separated target regions             | `Egypt, Saudi Arabia, Remote, United States`                                                        |
+| `LINKEDIN_LOCATIONS`      | Comma-separated target regions             | `Egypt, Saudi Arabia`                                                                               |
 | `SCRAPE_INTERVAL_MINUTES` | Minutes between scrape cycles              | `10`                                                                                                |
 | `LOG_LEVEL`               | Logging verbosity                          | `INFO`                                                                                              |
 
@@ -67,7 +67,7 @@ python main.py
 TELEGRAM_BOT_TOKEN="your_token_here"
 TELEGRAM_CHAT_ID="-100..."
 LINKEDIN_KEYWORDS="system administrator, network engineer, devops, cloud architect, infrastructure, linux, windows server, information tech, cyber security, it support, sre"
-LINKEDIN_LOCATIONS="Egypt, Saudi Arabia, Remote, United States, Canada, United Kingdom, Germany"
+LINKEDIN_LOCATIONS="Egypt, Saudi Arabia"
 SCRAPE_INTERVAL_MINUTES=10
 LOG_LEVEL="INFO"
 ```
