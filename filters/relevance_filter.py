@@ -47,6 +47,18 @@ TITLE_WHITELIST = [
     r"storage\s*engineer",
     r"backup\s*engineer",
     r"release\s*engineer",
+    r"soc\s*analyst",
+    r"incident\s*responder",
+    r"penetration\s*tester",
+    r"pentester",
+    r"vulnerability\s*analyst",
+    r"cloud\s*security",
+    r"devsecops",
+    r"infosec",
+    r"compliance\s*officer",
+    r"compliance\s*admin",
+    r"security\s*specialist",
+    r"information\s*security",
 ]
 
 # Compiled for performance (case-insensitive)
@@ -92,7 +104,9 @@ DESCRIPTION_KEYWORDS = [
     "dns", "dhcp", "raid", "san", "nas", "powershell", "bash", "monitoring",
     "incident", "uptime", "datacenter", "data center", "on-call", "sla",
     "itil", "windows server", "hypervisor", "esxi", "openstack", "puppet",
-    "chef", "pagerduty", "splunk", "elk", "siem",
+    "chef", "pagerduty", "splunk", "elk", "siem", "dfir", "edr", "xdr", "ids/ips",
+    "penetration test", "vulnerability management", "iso 27001", "nist", "soc2",
+    "pci dss", "compliance",
 ]
 
 # Minimum number of description keyword hits to accept an ambiguous title

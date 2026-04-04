@@ -13,14 +13,12 @@ No API keys. No Selenium. No heavy browser automation. This bot uses LinkedIn's 
 - System Administrator / SysAdmin
 - Network Engineer / Network Admin
 - DevOps Engineer
-- Cloud Architect / Cloud Engineer
-- Data Center Technician
-- Infrastructure Engineer
-- Site Reliability Engineer (SRE)
-- IT Operations / IT Support
-- Linux / Windows Server Administrator
-- Security Engineer / Analyst
-- Platform Engineer / NOC Engineer
+- Security Engineer / SOC Analyst
+- Cyber Security Specialist / Analyst
+- Incident Responder / Pentester
+- DevSecOps / Cloud Security
+- Solutions Architect / Infrastructure Manager
+- Platform / NOC / SRE Engineer
 
 ### Key Features
 
